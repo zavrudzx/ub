@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#D7E4E7">
+  <meta name="description" content="Ub personal portfolio dedicated to steady daily learning and growing 1% every day to create lasting impact.">
+  <meta property="og:title" content="Ub">
+  <meta property="og:description" content="Committed to steady daily learning, even by 1%, to build thoughtful work with real value.">
+  <meta property="og:type" content="website">
+  <title>Ub</title>
+
+  <!-- Inline SVG favicon to prevent 404 requests -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2303294A'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23DCE6E8'/%3E%3Ccircle cx='44' cy='20' r='5' fill='%2390443A'/%3E%3C/svg%3E"
+  >
+
+  <!-- Typography: lightweight Google Fonts with local system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..500;1,9..144,400..500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="portfolio" aria-label="Ub personal profile">
+    <!-- Ambient studio mist lighting (pure CSS) -->
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <div class="stage">
+      <!-- Personal branding portrait (top on mobile and tablet, right on desktop) -->
+      <section class="visual-col" aria-label="Profile portrait">
+        <div class="portrait-frame" id="portraitFrame">
+          <img
+            src="assets/ub.jpg"
+            alt="Personal portrait"
+            class="portrait-img"
+            id="portraitImg"
+            width="682"
+            height="1024"
+            decoding="async"
+            fetchpriority="high"
+          >
+          <!-- Subtle fallback if assets/ub.jpg is not found -->
+          <div class="portrait-fallback" aria-hidden="true">
+            <span>assets/ub.jpg</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial bio (bottom on mobile and tablet, left on desktop) -->
+      <section class="content-col">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>1% Better · Every Day</span>
+        </p>
+
+        <h1 class="headline">
+          Steady growth,<br>
+          <span class="headline-accent">lasting</span> impact.
+        </h1>
+
+        <p class="bio">
+          I believe meaningful progress rarely comes from a single leap, but
+          from the quiet discipline of learning each day. However small the
+          step, even just 1%, I turn it into thoughtful work and solutions that
+          create real value.
+        </p>
+
+        <div class="cta-group">
+          <a
+            href="mailto:wanv@tuta.io?subject=Hello%20%7C%20Inquiry%20%26%20Collaboration"
+            class="cta-editorial"
+            aria-label="Contact via Email"
+          >
+            <span class="cta-editorial-label">Contact via Email</span>
+            <span class="cta-editorial-arrows" aria-hidden="true">
+              <svg class="btn-arrow arrow-primary" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7"></path>
+                <path d="M8 7h9v9"></path>
+              </svg>
+              <svg class="btn-arrow arrow-secondary" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7"></path>
+                <path d="M8 7h9v9"></path>
+              </svg>
+            </span>
+            <span class="cta-editorial-track" aria-hidden="true">
+              <span class="cta-editorial-dot"></span>
+            </span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
